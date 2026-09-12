@@ -1,159 +1,181 @@
 # Hi, I'm Anas Hussain 👋
 
-**Backend Software Engineer | PHP/Laravel → Go | Backend & Distributed Systems**
+### Senior Software Engineer | Backend Engineering | System Design | Distributed Systems
 
-I’m a backend engineer with **7+ years of professional experience**, primarily with PHP and Laravel. I’m currently transitioning to **Go** with a focus on backend engineering, concurrency, networking, distributed systems, and cloud infrastructure.
+I’m a Senior Software Engineer with **7+ years of professional experience** building, maintaining, and evolving production backend systems.
 
----
+My primary focus is **software engineering and backend systems** — designing software that is maintainable, scalable, reliable, testable, and performant.
 
-## 🧑‍💻 About Me
-
-|                  |                                                                                     |
-| ---------------- | ----------------------------------------------------------------------------------- |
-| 💼 Experience    | 7+ years of backend development experience                                          |
-| 🏗️ Background   | **PHP, Laravel, REST APIs, SQL, and backend architecture**                          |
-| 🚀 Current Focus | **Go and systems engineering**                                                      |
-| 🌐 Interests     | **Distributed systems, cloud infrastructure, and high-performance backend systems** |
-| 🧠 Learning      | Hands-on projects, source-code exploration, and problem solving                     |
-| 🎯 Opportunities | **Remote and high-impact backend engineering opportunities**                        |
+I’m particularly interested in understanding what happens beyond the framework level: how systems are designed, how components communicate, how data flows through a system, where bottlenecks occur, and how software can evolve safely as complexity and scale increase.
 
 ---
 
-## 🚀 Current Focus
+## 🧠 Engineering Focus
 
-```text
-PHP/Laravel
-     ↓
-    Go
-     ↓
-Backend Engineering
-     ↓
-Concurrency & Networking
-     ↓
-Distributed Systems
-     ↓
-Cloud & Infrastructure
-     ↓
-System Design
-     ↓
-Open Source
-```
-
----
-
-# 🧭 Current Engineering Journey
-
-### 🧱 Foundations
-
-| Status | Focus                       |
-| ------ | --------------------------- |
-| ✅      | Object-Oriented Programming |
-| ✅      | SOLID Principles            |
-| 🔄     | Object Design Fundamentals  |
-| 🔄     | Design Patterns             |
-| 🔄     | Clean Code & Refactoring    |
-| 🔄     | Testing & Testable Design   |
-
-### 🐹 Go & Backend Engineering
-
-| Status | Focus                               |
-| ------ | ----------------------------------- |
-| 🔄     | Go fundamentals                     |
-| 🔄     | Idiomatic Go                        |
-| 🔄     | Go standard library                 |
-| 🔄     | Error handling                      |
-| 🔄     | Concurrency                         |
-| 🔄     | Goroutines & Channels               |
-| 🔄     | HTTP & Networking                   |
-| 🔄     | Testing & Benchmarking              |
-| 🔄     | Profiling & Performance Engineering |
-| 🔄     | Production-grade backend services   |
-
-### ⚙️ Systems Engineering
-
-| Status | Focus                          |
-| ------ | ------------------------------ |
-| 🔄     | Linux                          |
-| 🔄     | Networking                     |
-| 🔄     | Operating Systems fundamentals |
-| 🔄     | Databases                      |
-| 🔄     | Caching                        |
-| 🔄     | Message Queues                 |
-| 🔄     | Distributed Systems            |
-| 🔄     | Reliability & Fault Tolerance  |
-| 🔄     | Observability                  |
-| 🔄     | System Design                  |
-
-### ☁️ Cloud & Infrastructure
-
-| Status | Focus                                 |
-| ------ | ------------------------------------- |
-| 🔄     | Docker                                |
-| 🔄     | Kubernetes                            |
-| 🔄     | AWS                                   |
-| 🔄     | CI/CD                                 |
-| 🔄     | Cloud-native architecture             |
-| 🔄     | Infrastructure & platform engineering |
-
-### 🌍 Open Source
-
-| Status | Focus                                     |
-| ------ | ----------------------------------------- |
-| 🔄     | Reading mature open-source Go codebases   |
-| 🔄     | Small open-source contributions           |
-| 🔄     | Go ecosystem contributions                |
-| 🔄     | Cloud-native / CNCF ecosystem exploration |
+* Backend Engineering
+* Software Architecture
+* System Design
+* Distributed Systems
+* Object-Oriented Design
+* SOLID Principles
+* Design Patterns
+* Low-Level Design (LLD)
+* High-Level Design (HLD)
+* API Design & REST APIs
+* Database Design & Optimization
+* Performance Engineering
+* Scalability & Reliability
+* Caching & Asynchronous Processing
+* Networking & Web Internals
+* Testing & Code Quality
+* Linux & Cloud Infrastructure
+* Docker & Containerization
+* CI/CD & Software Delivery
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Technical Experience
 
-### 🐹 Primary — Backend & Systems
+**Languages & Backend**
 
-**Go · PHP · Laravel · REST APIs · HTTP · SQL · PostgreSQL · MySQL**
+* PHP
+* Laravel
+* REST APIs
+* Object-Oriented Programming
 
-### ☁️ Cloud & Infrastructure
+**Databases**
 
-**Linux · Docker · AWS · AWS EC2 · AWS S3 · GitHub Actions · CI/CD**
+* MySQL
+* Query Optimization
+* Indexing
+* Database Performance
+* Database Scaling
 
-### 🧠 Engineering
+**Infrastructure & Cloud**
 
-**Data Structures & Algorithms · Object-Oriented Design · SOLID · Design Patterns · Dependency Injection · Clean Code · Testing · Performance Engineering · System Design · Distributed Systems**
+* AWS
+* Docker
+* Linux
+* CI/CD
 
-### 🔍 Currently Exploring
+**Backend Architecture**
 
-**Go concurrency · Networking · Distributed systems · Cloud-native systems · Kubernetes · Observability · High-performance backend systems · Open-source Go projects**
+* Caching
+* Queues
+* Asynchronous Processing
+* API Integrations
+* Authentication & Authorization
+* Performance Optimization
+* Scalable Backend Systems
+
+**Engineering Practices**
+
+* SOLID Principles
+* Design Patterns
+* LLD & HLD
+* System Design
+* Automated Testing
+* Git
+* SDLC
+* Code Review
+* Open Source Contribution
 
 ---
 
-## ✍️ Writing
+## 🔬 What I'm Exploring
 
-I write about software engineering, backend development, Go, system design, clean code, and software architecture.
+I’m continuously strengthening my understanding of the fundamentals behind production software systems.
 
-* 📝 [Dev.to](https://dev.to/anashussain284)
-* 💼 [LinkedIn](https://linkedin.com/in/anashussain284)
-* 📧 [Email](mailto:anashussain284@gmail.com)
+Current areas of interest include:
 
----
+* Distributed systems
+* Concurrency & parallelism
+* Networking
+* Reliability engineering
+* Observability
+* System scalability
+* Database internals
+* Performance engineering
+* Messaging systems
+* Fault tolerance
+* Cloud architecture
+* Software architecture & design trade-offs
 
-# 🎯 2026–2027 Goals
-
-* 🎯 Become highly proficient in Go
-* 🎯 Transition from PHP/Laravel backend development to Go backend engineering
-* 🎯 Build production-quality Go projects
-* 🎯 Strengthen Data Structures & Algorithms
-* 🎯 Master LLD and System Design fundamentals
-* 🎯 Develop strong distributed-systems fundamentals
-* 🎯 Improve Linux and networking knowledge
-* 🎯 Build cloud-native engineering skills
-* 🎯 Contribute to open-source projects
-* 🎯 Build a strong public engineering portfolio
-* 🎯 Move into a higher-impact backend/platform engineering role
+My goal is to become a stronger **systems-oriented software engineer**, capable of reasoning about complex backend systems rather than focusing only on framework-level implementation.
 
 ---
 
-## 🎯 Direction
+## 🏗️ How I Approach Software Engineering
 
-My goal is to grow from a Laravel backend developer into a **strong Go backend/platform engineer**, capable of designing, building, and operating reliable distributed systems.
+I believe good software engineering is more than writing code.
 
-> *Great engineers understand not only how a system works, but why it works.*
+I focus on:
+
+**Requirements → Design → Trade-offs → Implementation → Testing → Deployment → Observability → Performance → Reliability → Scalability**
+
+When designing a system, I try to understand:
+
+* What problem are we solving?
+* What are the functional and non-functional requirements?
+* What are the important trade-offs?
+* How will the system behave under load?
+* Where can it fail?
+* How will we detect and debug failures?
+* How will the system evolve over time?
+* How can we keep the design simple and maintainable?
+
+---
+
+## 📚 Learning Philosophy
+
+I learn primarily by **building, experimenting, reading source code, studying real systems, and solving engineering problems**.
+
+Rather than collecting technologies, I’m interested in understanding the underlying concepts and trade-offs that make those technologies useful.
+
+> **Build systems. Understand the internals. Study the trade-offs. Improve continuously.**
+
+---
+
+## 🚀 Projects & Experiments
+
+This repository contains my experiments, learning projects, engineering notes, and implementations related to:
+
+* Backend engineering
+* Software architecture
+* System design
+* Algorithms & data structures
+* Databases
+* Networking
+* Performance optimization
+* Distributed systems
+* Testing
+* Linux & infrastructure
+* Software engineering fundamentals
+
+Each project is intended to explore a specific engineering problem or concept rather than simply demonstrate a technology.
+
+---
+
+## 🌱 Open Source
+
+I’m interested in contributing to open-source projects and learning from engineers who build and maintain large-scale software systems.
+
+I believe open source is one of the best ways to understand:
+
+* Production-quality code
+* Software architecture
+* Engineering conventions
+* Code review
+* Collaboration
+* Long-term software maintenance
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: [Anas Hussain](https://www.linkedin.com/)
+* GitHub: [Anas Hussain](https://github.com/)
+
+---
+
+### Building better software, one engineering problem at a time.
