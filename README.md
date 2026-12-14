@@ -13,7 +13,7 @@
 
 Software Engineering Professional and Technical Team Lead with **7+ years of industry experience** in software development, engineering team leadership, project coordination, and software delivery.
 
-I have led engineering teams of **5 to 10 members**, prepared technical effort estimates and delivery schedules, facilitated daily stand-ups, supported sprint reviews and retrospectives, conducted weekly performance reviews, mentored engineers, and coordinated directly with clients and stakeholders.
+I have led engineering teams of **5 to 20 members**, prepared technical effort estimates and delivery schedules, facilitated daily stand-ups, supported sprint reviews and retrospectives, conducted weekly performance reviews, mentored engineers, and coordinated directly with clients and stakeholders.
 
 I am currently transitioning my career toward dedicated management roles—**IT Project Manager, Technical Project Manager, Delivery Manager, Technical Delivery Manager, Agile Delivery Lead, and Scrum Master**—combining a practical software engineering foundation with structured delivery and people leadership.
 
@@ -23,7 +23,7 @@ I am currently transitioning my career toward dedicated management roles—**IT 
 
 - **Project & Delivery Management:** Project Coordination, Project Execution, Delivery Planning, Technical Effort Estimation, Timeline & Milestone Tracking, Task Prioritization & Allocation, Dependency Management, Release Coordination.
 - **Agile & Scrum:** Agile Methodology, Scrum Framework, Daily Stand-ups, Sprint Tracking, Sprint Reviews, Sprint Retrospectives, Kanban, Backlog Coordination, Continuous Improvement.
-- **People & Team Management:** Engineering Team Leadership (5–10 members), Workload Distribution, Performance Monitoring, Weekly Team Reviews, Mentoring, Conflict Resolution, Blocker Removal.
+- **People & Team Management:** Engineering Team Leadership (5–20 members), Workload Distribution, Performance Monitoring, Weekly Team Reviews, Mentoring, Conflict Resolution, Blocker Removal.
 - **Stakeholder Management:** Client Communication, Requirement Gathering & Clarification, Stakeholder Coordination, Expectation Management, Technical Discussions, Status Updates.
 - **Risk & Quality Management:** Risk Identification, Issue Management, Root Cause Analysis, Quality Assurance Coordination, Defect Resolution, SDLC Governance.
 - **Project & Workflow Tools:** Jira, Trello, Confluence, Kanban, Asana.
