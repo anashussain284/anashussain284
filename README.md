@@ -1,181 +1,68 @@
-# Hi, I'm Anas Hussain 👋
+# Anas Hussain M
 
-### Senior Software Engineer | Backend Engineering | System Design | Distributed Systems
+**IT Project Management | Agile Delivery | Technical Leadership | Engineering Team Management**
 
-I’m a Senior Software Engineer with **7+ years of professional experience** building, maintaining, and evolving production backend systems.
-
-My primary focus is **software engineering and backend systems** — designing software that is maintainable, scalable, reliable, testable, and performant.
-
-I’m particularly interested in understanding what happens beyond the framework level: how systems are designed, how components communicate, how data flows through a system, where bottlenecks occur, and how software can evolve safely as complexity and scale increase.
-
----
-
-## 🧠 Engineering Focus
-
-* Backend Engineering
-* Software Architecture
-* System Design
-* Distributed Systems
-* Object-Oriented Design
-* SOLID Principles
-* Design Patterns
-* Low-Level Design (LLD)
-* High-Level Design (HLD)
-* API Design & REST APIs
-* Database Design & Optimization
-* Performance Engineering
-* Scalability & Reliability
-* Caching & Asynchronous Processing
-* Networking & Web Internals
-* Testing & Code Quality
-* Linux & Cloud Infrastructure
-* Docker & Containerization
-* CI/CD & Software Delivery
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-f59e0b?style=flat-square&logo=googlechrome&logoColor=black)](https://anashussain284.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anashussain284/)
+[![DEV.to](https://img.shields.io/badge/DEV.to-Articles_%26_Case_Studies-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/anashussain284)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/14830068/anas-hussain-m)
 
 ---
 
-## 🛠️ Technical Experience
+### Professional Overview
 
-**Languages & Backend**
+Software Engineering Professional and Technical Team Lead with **7+ years of industry experience** in software development, engineering team leadership, project coordination, and software delivery.
 
-* PHP
-* Laravel
-* REST APIs
-* Object-Oriented Programming
+I have led engineering teams of **5 to 10 members**, prepared technical effort estimates and delivery schedules, facilitated daily stand-ups, supported sprint reviews and retrospectives, conducted weekly performance reviews, mentored engineers, and coordinated directly with clients and stakeholders.
 
-**Databases**
-
-* MySQL
-* Query Optimization
-* Indexing
-* Database Performance
-* Database Scaling
-
-**Infrastructure & Cloud**
-
-* AWS
-* Docker
-* Linux
-* CI/CD
-
-**Backend Architecture**
-
-* Caching
-* Queues
-* Asynchronous Processing
-* API Integrations
-* Authentication & Authorization
-* Performance Optimization
-* Scalable Backend Systems
-
-**Engineering Practices**
-
-* SOLID Principles
-* Design Patterns
-* LLD & HLD
-* System Design
-* Automated Testing
-* Git
-* SDLC
-* Code Review
-* Open Source Contribution
+I am currently transitioning my career toward dedicated management roles—**IT Project Manager, Technical Project Manager, Delivery Manager, Technical Delivery Manager, Agile Delivery Lead, and Scrum Master**—combining a practical software engineering foundation with structured delivery and people leadership.
 
 ---
 
-## 🔬 What I'm Exploring
+### Core Management Competencies
 
-I’m continuously strengthening my understanding of the fundamentals behind production software systems.
-
-Current areas of interest include:
-
-* Distributed systems
-* Concurrency & parallelism
-* Networking
-* Reliability engineering
-* Observability
-* System scalability
-* Database internals
-* Performance engineering
-* Messaging systems
-* Fault tolerance
-* Cloud architecture
-* Software architecture & design trade-offs
-
-My goal is to become a stronger **systems-oriented software engineer**, capable of reasoning about complex backend systems rather than focusing only on framework-level implementation.
+- **Project & Delivery Management:** Project Coordination, Project Execution, Delivery Planning, Technical Effort Estimation, Timeline & Milestone Tracking, Task Prioritization & Allocation, Dependency Management, Release Coordination.
+- **Agile & Scrum:** Agile Methodology, Scrum Framework, Daily Stand-ups, Sprint Tracking, Sprint Reviews, Sprint Retrospectives, Kanban, Backlog Coordination, Continuous Improvement.
+- **People & Team Management:** Engineering Team Leadership (5–10 members), Workload Distribution, Performance Monitoring, Weekly Team Reviews, Mentoring, Conflict Resolution, Blocker Removal.
+- **Stakeholder Management:** Client Communication, Requirement Gathering & Clarification, Stakeholder Coordination, Expectation Management, Technical Discussions, Status Updates.
+- **Risk & Quality Management:** Risk Identification, Issue Management, Root Cause Analysis, Quality Assurance Coordination, Defect Resolution, SDLC Governance.
+- **Project & Workflow Tools:** Jira, Trello, Confluence, Kanban, Asana.
 
 ---
 
-## 🏗️ How I Approach Software Engineering
+### Leadership & Career Progression
 
-I believe good software engineering is more than writing code.
-
-I focus on:
-
-**Requirements → Design → Trade-offs → Implementation → Testing → Deployment → Observability → Performance → Reliability → Scalability**
-
-When designing a system, I try to understand:
-
-* What problem are we solving?
-* What are the functional and non-functional requirements?
-* What are the important trade-offs?
-* How will the system behave under load?
-* Where can it fail?
-* How will we detect and debug failures?
-* How will the system evolve over time?
-* How can we keep the design simple and maintainable?
+- **Senior Software Engineer and Team Lead** — *Waybeo Software Solutions Pvt Ltd* *(Jan 2025 – Present)*
+  - Leading a 5-member engineering team across task allocation, workload distribution, mentoring, weekly performance reviews, and conflict resolution.
+  - Preparing technical effort estimates and delivery timelines in coordination with the Delivery Manager while running daily stand-ups and supporting Agile ceremonies.
+  - Partnering with customer success teams and clients on requirement clarification, solution evaluation, and release coordination.
+- **Senior Software Engineer and Team Lead** — *Aakri Impact Pvt Ltd* *(Mar 2022 – Nov 2024)*
+  - Led a 10-member engineering team, managing task priorities, technical guidance, workload balance, and performance monitoring.
+  - Managed end-to-end client and stakeholder communication, requirement gathering, dependency tracking, and roadblock resolution.
+  - Supported release management and CI/CD automation (AWS EC2, S3, GitHub Actions) alongside targeted SQL optimization (~20% query performance improvement).
+- **Earlier Software Engineering Roles (2018 – 2022)** — *Phases Technology Pvt Ltd*, *Dishasoft Info Solutions Pvt Ltd*, *Progressive Cybernetics Pvt Ltd*
+  - Built production web applications and REST APIs using PHP, Laravel, MySQL, and JavaScript, establishing the engineering foundation that informs my technical delivery judgment today.
 
 ---
 
-## 📚 Learning Philosophy
+### Management Portfolio & Learning Focus
 
-I learn primarily by **building, experimenting, reading source code, studying real systems, and solving engineering problems**.
-
-Rather than collecting technologies, I’m interested in understanding the underlying concepts and trade-offs that make those technologies useful.
-
-> **Build systems. Understand the internals. Study the trade-offs. Improve continuously.**
+- **Management Artifacts & Case Studies:** Exploring end-to-end software project planning, six-sprint Agile simulations, RAID/risk registers, stakeholder communication frameworks, and team management playbooks on my [portfolio website](https://anashussain284.github.io).
+- **Knowledge Sharing:** Publishing articles and practical case studies on [DEV.to](https://dev.to/anashussain284) covering software architecture, Agile delivery, and engineering leadership.
+- **Certification Roadmap (Planned):** Preparing toward *PSM I*, *CSM*, *CAPM / PMP*, and *ITIL 4 Foundation*.
 
 ---
 
-## 🚀 Projects & Experiments
+### Technical Foundation
 
-This repository contains my experiments, learning projects, engineering notes, and implementations related to:
+> *"My engineering background enables me to understand technical dependencies, estimation trade-offs, implementation risks, and release complexities when leading software delivery."*
 
-* Backend engineering
-* Software architecture
-* System design
-* Algorithms & data structures
-* Databases
-* Networking
-* Performance optimization
-* Distributed systems
-* Testing
-* Linux & infrastructure
-* Software engineering fundamentals
-
-Each project is intended to explore a specific engineering problem or concept rather than simply demonstrate a technology.
+`PHP` • `Laravel` • `MySQL` • `MongoDB` • `Redis` • `REST APIs` • `AWS (EC2, S3)` • `Docker` • `Git & GitHub Actions CI/CD` • `System Design & SDLC`
 
 ---
 
-## 🌱 Open Source
+### Get in Touch
 
-I’m interested in contributing to open-source projects and learning from engineers who build and maintain large-scale software systems.
-
-I believe open source is one of the best ways to understand:
-
-* Production-quality code
-* Software architecture
-* Engineering conventions
-* Code review
-* Collaboration
-* Long-term software maintenance
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: [Anas Hussain](https://www.linkedin.com/)
-* GitHub: [Anas Hussain](https://github.com/)
-
----
-
-### Building better software, one engineering problem at a time.
+- **Email:** [anashussain284@gmail.com](mailto:anashussain284@gmail.com)
+- **LinkedIn:** [linkedin.com/in/anashussain284](https://www.linkedin.com/in/anashussain284/)
+- **Blog:** [dev.to/anashussain284](https://dev.to/anashussain284)
